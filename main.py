@@ -2,10 +2,10 @@
 import os
 
 # Three slots: what the recipient is doing now, a peer who already did it, and how fast.
-FORMULA = "[Their current initiative] — how [peer company] did it in [timeframe]"
+FORMULA = "Your [current initiative] — how [peer company] did theirs in [timeframe]"
 SLOTS = {
-    "[Their current initiative]": "Northwind's EU launch",
-    "[peer company]": "Ledgerly",
+    "[current initiative]": "second clinic launch",
+    "[peer company]": "Brightsmile",
     "[timeframe]": "6 weeks",
 }
 
